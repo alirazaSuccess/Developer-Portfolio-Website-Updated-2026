@@ -1,0 +1,525 @@
+@import "tailwindcss";
+/* Home Section Style */
+
+
+
+body {
+    transition: background-color 0.3s, color 0.3s;
+    /* Smooth transition */
+}
+
+.Text_Home {
+    font-size: 45px;
+}
+
+h1 {
+    color: #27313f;
+}
+
+.dark h1 {
+    color: white;
+}
+
+.text-dark {
+    color: black;
+}
+
+.dark .text-dark {
+    color: white;
+}
+
+circle {
+    stroke: rgba(165, 165, 165, 0.473);
+}
+
+.dark circle {
+    stroke: white;
+}
+
+.bg-progress {
+    background-color: rgba(165, 165, 165, 0.473);
+}
+
+.dark .bg-progress {
+    background-color: transparent;
+}
+
+.resume-btn {
+    border-color: #27313f;
+    color: black;
+    cursor: pointer;
+}
+
+.dark .resume-btn {
+    border-color: white;
+    color: white;
+}
+
+input::placeholder {
+    color: black;
+}
+
+.dark input::placeholder {
+    color: white;
+}
+
+#contact input {
+    color: black;
+}
+
+.dark input {
+    color: white !important;
+}
+
+textarea::placeholder {
+    color: black;
+}
+
+.dark textarea::placeholder {
+    color: white;
+}
+
+/* Back Top Css Button Styling*/
+#scrollToTopBtn {
+    display: none;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 99;
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    padding: 15px;
+}
+
+#scrollToTopBtn:hover {
+    background-color: #14FF6aE8;
+    transition-duration: 1000ms;
+}
+
+.Navbar_Slide {
+    animation: Slide 0.1s 0s linear;
+}
+
+.theme-mob-btn {
+    display: none;
+}
+
+/* Background Fade */
+@keyframes bgFade {
+    0% {
+        opacity: 40;
+        background-color: #ffffff;
+        filter: blur(8px);
+    }
+
+    100% {
+        opacity: 1;
+        background-color: #ffffff;
+        filter: blur(0);
+    }
+}
+
+.animate-bgFade {
+    animation: bgFade 1s ease-out forwards;
+}
+
+/* 3D Logo Spin Animation */
+
+@keyframes logoSpinReveal {
+    0% {
+        opacity: 0;
+        transform: rotateY(180deg) scale(0.5);
+    }
+
+    50% {
+        opacity: 1;
+        transform: rotateY(0deg) scale(1.1);
+    }
+
+    100% {
+        opacity: 1;
+        transform: rotateY(0deg) scale(1);
+    }
+}
+
+.animate-logoSpin {
+    animation: logoSpinReveal 2s ease-in-out forwards;
+}
+
+/* Animation Class */
+.animate-logoFade {
+    animation: logoFade 2s ease-in-out forwards;
+}
+
+@keyframes Slide {
+    0% {
+        width: 0px;
+    }
+
+    100% {
+        width: 200px;
+    }
+}
+
+/* Home Page Css Code */
+
+.dark body {
+    background-color: #020617;
+}
+
+.nav-main {
+    /* background-color: #27313f; */
+    background-color: #2d2e29d3;
+}
+
+.dark .nav-main {
+    background-color: #27313f;
+}
+
+.footer-main {
+    /* background-color: #27313f; */
+    background-color: #2d2e29d3;
+}
+
+.dark .footer-main {
+    background-color: #27313f;
+}
+
+.reveal {
+    margin-top: 100px;
+}
+
+/* Home  page css styling End*/
+
+/* About Page  Styling  */
+
+/* Skills Page Style */
+
+/* Skills Bar styling End */
+
+#Circle {
+    fill: none;
+    stroke: #00ff22;
+    stroke-width: 20px;
+    stroke-dasharray: 595;
+    stroke-dashoffset: 595px;
+    animation: progress 2s linear forwards;
+}
+
+#Circle_2 {
+    fill: none;
+    stroke: #00ff22;
+    stroke-width: 20px;
+    stroke-dasharray: 595;
+    stroke-dashoffset: 595;
+    animation: progress_2 2s linear forwards;
+}
+
+#Circle_3 {
+    fill: none;
+    stroke: #00ff22;
+    stroke-width: 20px;
+    stroke-dasharray: 595;
+    stroke-dashoffset: 595;
+    animation: progress_3 2s linear forwards;
+}
+
+#Circle_4 {
+    fill: none;
+    stroke: #00ff22;
+    stroke-width: 20px;
+    stroke-dasharray: 595;
+    stroke-dashoffset: 595;
+    animation: progress_4 2s linear forwards;
+}
+
+.footer {
+    margin-top: 20px;
+}
+
+.footer li {
+    font-size: 14px;
+}
+
+/* About Page Css Styling End */
+
+/* Skills Animation styling  */
+
+.skill_bar_main {
+    width: 600px;
+}
+
+@keyframes fillBar {
+    from {
+        width: 0;
+    }
+
+    to {
+        width: var(--skill-percent);
+    }
+}
+
+.skill-fill {
+    animation: fillBar 10s ease forwards;
+}
+
+
+
+@keyframes progress {
+    100% {
+        stroke-dashoffset: 280;
+    }
+}
+
+@keyframes progress_2 {
+    100% {
+        stroke-dashoffset: 365;
+    }
+}
+
+@keyframes progress_3 {
+    100% {
+        stroke-dashoffset: 340;
+    }
+}
+
+@keyframes progress_4 {
+    100% {
+        stroke-dashoffset: 390;
+    }
+}
+
+/* My Skills Page Styling End */
+
+/* My Portfolio page Css Styling */
+
+/* Define Screen Sizes */
+
+/* 1200px Screen  */
+
+@media (max-width:1200px) {
+    .About_Head {
+        display: none;
+    }
+
+    .slide_Reveal img {
+        width: 400px;
+        height: 400px;
+    }
+}
+
+/* 1030px Screen  */
+
+@media (max-width:1020px) {
+    .Text_Home {
+        font-size: 35px;
+        width: 50%;
+    }
+
+    .About_Head {
+        display: block;
+    }
+
+    .About_Head_2 {
+        display: none;
+    }
+
+    .About_Main {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .About_text {
+        margin-left: 0px;
+    }
+
+    .About_text p {
+        width: 500px;
+    }
+
+    .theme-mob-btn {
+        display: unset;
+    }
+}
+
+/* 770px Screen  */
+
+@media (max-width:770px) {
+    .Text_Home {
+        font-size: 25px;
+    }
+
+    .Home_Main {
+        flex-direction: column-reverse;
+        margin-left: 20px;
+        width: 90%;
+    }
+
+    .Home_Img {
+        width: 75%;
+    }
+
+    .About_text p {
+        width: 450px;
+    }
+
+    .text_Main {
+        margin-top: 50px;
+        width: 470px;
+        width: 80% !important;
+    }
+}
+
+/* 65px Screen  */
+
+@media (max-width:650px) {
+    .Home_Img {
+        width: 85%;
+    }
+
+    .text_Main {
+        margin-top: 50px;
+        width: 100% !important;
+    }
+
+    .Text_Home {
+        font-size: 30px !important;
+    }
+
+    .About_Head {
+        display: block;
+    }
+
+    .About_Main {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .About_Main img {
+        width: 470px;
+        height: 500px;
+    }
+
+    .About_Para {
+        width: 500px;
+        margin-left: 30px;
+    }
+
+    .skill_bar_main {
+        width: 450px;
+    }
+}
+
+/* 499px Screen  */
+@media (max-width:499px) {
+    .Nav_Main {
+        margin-left: 2px;
+        margin-right: 2px;
+    }
+
+    .About_Main img {
+        width: 350px;
+        height: 400px;
+    }
+
+    .About_Para {
+        margin-left: 60px;
+        width: 320px;
+    }
+
+    .About_Para p {
+        width: 350px;
+    }
+
+    .text_Main {
+        margin-top: 50px;
+        width: 350px;
+    }
+
+    .Text_Home {
+        font-size: xx-large;
+    }
+
+    .skill_bar_main {
+        width: 370px;
+    }
+}
+
+@media (max-width: 450px) {
+    .custom-grid {
+        grid-template-columns: repeat(1, minmax(0, 1fr)) !important;
+    }
+}
+
+/* 370px Screen  */
+
+@media (max-width:370px) {
+    .text_Main {
+        margin-top: 50px;
+        width: 300px;
+    }
+
+    ;
+
+    .Text_Home {
+        font-size: xx-large;
+    }
+
+    ;
+
+    .About_Para {
+        margin-left: 100px;
+        width: 320px;
+    }
+
+    ;
+
+    .About_Para p {
+        width: 300px;
+        gap: 50px;
+    }
+
+    ;
+}
+
+@media (max-width:786px) {
+    .dark .service-text:hover{
+    color: black;
+    background-color: white;
+}
+.service-text:hover{
+    background-color: #D4D4D4;
+    border: unset;
+}
+}
+
+.default-background{
+background-color: white;
+}
+
+.service-text{
+    color: black;
+}
+
+.dark .service-text{
+    color: white;
+}
+.dark .service-text:hover{
+    color: black;
+}
+
+.dark .default-background{
+    background-color: transparent;
+}
+
+.service-filler{
+    background-color: #D4D4D4;
+    border: unset;
+}
+
+.dark .service-filler {
+    background-color: white;
+}
